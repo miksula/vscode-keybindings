@@ -40,9 +40,6 @@ It is designed to work both on screen and as a print-friendly one-page handout.
 
 ## Screenshot
 
-The project includes a built HTML cheatsheet rather than a separate image asset. To preview it:
+![VS Code cheatsheet preview](./vscode-cheatsheet.png)
 
-1. Open `vscode-cheatsheet.html` in your browser.
-2. Use the browser's print preview if you want to check the final one-page layout.
-
-If you want a static screenshot in the README later, capture the cheatsheet view and add an image file to the repository.
+The screenshot above shows the printable cheatsheet layout included in this repository.
