@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Sublime Text Mac Cheatsheet</title>
+	<style>
+		:root {
+			--paper: #f6f1e8;
+			--ink: #1f2933;
+			--muted: #52606d;
+			--accent: #b44d2a;
+			--line: #d9cbb8;
+			--panel: rgba(255, 252, 247, 0.9);
+		}
+
+		* {
+			box-sizing: border-box;
+		}
+
+		body {
+			margin: 0;
+			font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+			color: var(--ink);
+			background:
+				radial-gradient(circle at top left, rgba(180, 77, 42, 0.10), transparent 34%),
+				linear-gradient(180deg, #f9f5ee 0%, var(--paper) 100%);
+		}
+
+		.page {
+			max-width: 1200px;
+			margin: 0 auto;
+			padding: 28px 24px 32px;
+		}
+
+		.hero {
+			display: grid;
+			grid-template-columns: 1.45fr 0.85fr;
+			gap: 16px;
+			align-items: end;
+			border-bottom: 2px solid var(--line);
+			padding-bottom: 16px;
+			margin-bottom: 18px;
+		}
+
+		.title {
+			margin: 0;
+			font-family: Georgia, "Times New Roman", serif;
+			font-size: clamp(2rem, 3.5vw, 3.1rem);
+			line-height: 0.95;
+			letter-spacing: -0.03em;
+		}
+
+		.subtitle {
+			margin: 8px 0 0;
+			max-width: 48rem;
+			color: var(--muted);
+			font-size: 0.92rem;
+			line-height: 1.35;
+		}
+
+		.note {
+			background: var(--panel);
+			border: 1px solid var(--line);
+			border-radius: 12px;
+			padding: 10px 12px;
+			font-size: 0.84rem;
+			line-height: 1.35;
+			color: var(--muted);
+		}
+
+		.grid {
+			display: grid;
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+			gap: 12px;
+		}
+
+		.card {
+			background: var(--panel);
+			border: 1px solid var(--line);
+			border-radius: 14px;
+			padding: 12px 12px 8px;
+			box-shadow: 0 12px 30px rgba(31, 41, 51, 0.05);
+			break-inside: avoid;
+		}
+
+		.card h2 {
+			margin: 0 0 8px;
+			font-size: 0.74rem;
+			text-transform: uppercase;
+			letter-spacing: 0.16em;
+			color: var(--accent);
+		}
+
+		table {
+			width: 100%;
+			border-collapse: collapse;
+		}
+
+		tr:not(:last-child) {
+			border-bottom: 1px solid rgba(217, 203, 184, 0.65);
+		}
+
+		td {
+			padding: 5px 0;
+			vertical-align: top;
+			font-size: 0.84rem;
+		}
+
+		td:first-child {
+			width: 40%;
+			padding-right: 10px;
+		}
+
+		.keys {
+			display: inline-block;
+			font-weight: 700;
+			color: var(--ink);
+			letter-spacing: 0.02em;
+			white-space: nowrap;
+		}
+
+		.desc {
+			color: var(--muted);
+			line-height: 1.25;
+		}
+
+		.footer {
+			margin-top: 12px;
+			color: var(--muted);
+			font-size: 0.76rem;
+			text-align: right;
+		}
+
+		@media (max-width: 980px) {
+			.grid {
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+			}
+		}
+
+		@media (max-width: 820px) {
+			.hero,
+			.grid {
+				grid-template-columns: 1fr;
+			}
+
+			.page {
+				padding: 20px 16px 28px;
+			}
+		}
+
+		@media print {
+			body {
+				background: #fff;
+			}
+
+			.page {
+				max-width: none;
+				padding: 0.15in;
+			}
+
+			.card,
+			.note {
+				box-shadow: none;
+				background: #fff;
+			}
+
+			.hero {
+				margin-bottom: 10px;
+			}
+
+			.title {
+				font-size: 24pt;
+			}
+
+			.subtitle,
+			.note,
+			td {
+				font-size: 8.5pt;
+			}
+
+			.card h2 {
+				font-size: 8pt;
+			}
+		}
+	</style>
+</head>
+<body>
+	<main class="page">
+		<section class="hero">
+			<div>
+				<h1 class="title">VS Code Cheatsheet</h1>
+				<p class="subtitle">
+					One-page reference of roughly 40 day-to-day shortcuts for VS Code / Sublime Text for Mac.
+				</p>
+			</div>
+			<aside class="note">
+				<span>Mac Keyboard: </span> <b>⌘</b> Command, <b>⇧</b> Shift, <b>⌥</b> Option, <b>⌃</b> Control
+			</aside>
+		</section>
+
+		<section class="grid">
+			<article class="card">
+				<h2>Files</h2>
+				<table>
+					<tr><td><span class="keys">⌘P</span></td><td class="desc">Go to file</td></tr>
+					<tr><td><span class="keys">⌘T</span></td><td class="desc">Go to file overlay</td></tr>
+					<tr><td><span class="keys">⌘⇧P</span></td><td class="desc">Command palette</td></tr>
+					<tr><td><span class="keys">⌘O</span></td><td class="desc">Open file prompt</td></tr>
+					<tr><td><span class="keys">⌘N</span></td><td class="desc">New file</td></tr>
+					<tr><td><span class="keys">⌘S</span></td><td class="desc">Save</td></tr>
+					<tr><td><span class="keys">⌘⌥S</span></td><td class="desc">Save all</td></tr>
+					<tr><td><span class="keys">⌘W</span></td><td class="desc">Close tab</td></tr>
+					<tr><td><span class="keys">⌘⇧T</span></td><td class="desc">Reopen closed file</td></tr>
+				</table>
+			</article>
+
+			<article class="card">
+				<h2>Editing</h2>
+				<table>
+					<tr><td><span class="keys">⌘Z</span></td><td class="desc">Undo</td></tr>
+					<tr><td><span class="keys">⌘⇧Z</span></td><td class="desc">Redo</td></tr>
+					<tr><td><span class="keys">⌘/, ⌘'</span></td><td class="desc">Toggle comment</td></tr>
+					<tr><td><span class="keys">⌘X</span></td><td class="desc">Delete line</td></tr>
+					<tr><td><span class="keys">⌘⇧D</span></td><td class="desc">Duplicate line</td></tr>
+					<tr><td><span class="keys">⌘⇧J</span></td><td class="desc">Join lines</td></tr>
+					<tr><td><span class="keys">⌃⌘↑</span></td><td class="desc">Move line up</td></tr>
+					<tr><td><span class="keys">⌃⌘↓</span></td><td class="desc">Move line down</td></tr>
+					<tr><td><span class="keys">⌃⇧↑</span></td><td class="desc">Add cursor above</td></tr>
+					<tr><td><span class="keys">⌃⇧↓</span></td><td class="desc">Add cursor below</td></tr>
+				</table>
+			</article>
+
+			<article class="card">
+				<h2>Selection</h2>
+				<table>
+					<tr><td><span class="keys">⌘A</span></td><td class="desc">Select all</td></tr>
+					<tr><td><span class="keys">⌘L</span></td><td class="desc">Select line</td></tr>
+					<tr><td><span class="keys">⌘D</span></td><td class="desc">Add next match</td></tr>
+					<tr><td><span class="keys">⌘K ⌘D</span></td><td class="desc">Skip current match</td></tr>
+					<tr><td><span class="keys">⌘⇧L</span></td><td class="desc">Split into lines</td></tr>
+					<tr><td><span class="keys">⌘⇧A</span></td><td class="desc">Expand smart selection</td></tr>
+					<tr><td><span class="keys">⌃⇧M</span></td><td class="desc">Select brackets</td></tr>
+				</table>
+			</article>
+
+			<article class="card">
+				<h2>Search</h2>
+				<table>
+					<tr><td><span class="keys">⌘F</span></td><td class="desc">Find in file</td></tr>
+					<tr><td><span class="keys">⌘⌥F</span></td><td class="desc">Replace in file</td></tr>
+					<tr><td><span class="keys">⌘G</span></td><td class="desc">Find next</td></tr>
+					<tr><td><span class="keys">⌘⇧G</span></td><td class="desc">Find previous</td></tr>
+					<tr><td><span class="keys">⌘⇧F</span></td><td class="desc">Find in files</td></tr>
+					<tr><td><span class="keys">⌘⌥E</span></td><td class="desc">Replace next</td></tr>
+				</table>
+			</article>
+
+			<article class="card">
+				<h2>Navigation</h2>
+				<table>
+					<tr><td><span class="keys">⌘R</span></td><td class="desc">Go to symbol in file</td></tr>
+					<tr><td><span class="keys">⌘⇧R</span></td><td class="desc">Go to symbol in project</td></tr>
+					<tr><td><span class="keys">⌃G</span></td><td class="desc">Go to line</td></tr>
+					<tr><td><span class="keys">F12</span></td><td class="desc">Go to definition</td></tr>
+					<tr><td><span class="keys">⇧F12</span></td><td class="desc">Find references</td></tr>
+					<tr><td><span class="keys">⌃-</span></td><td class="desc">Jump back</td></tr>
+					<tr><td><span class="keys">⌃⇧-</span></td><td class="desc">Jump forward</td></tr>
+					<tr><td><span class="keys">⌃M</span></td><td class="desc">Move to bracket</td></tr>
+				</table>
+			</article>
+
+			<article class="card">
+				<h2>Tabs and Panes</h2>
+				<table>
+					<tr><td><span class="keys">⌘⌥←</span></td><td class="desc">Previous tab</td></tr>
+					<tr><td><span class="keys">⌘⌥→</span></td><td class="desc">Next tab</td></tr>
+					<tr><td><span class="keys">⌘1...⌘9</span></td><td class="desc">Jump to tab index</td></tr>
+					<tr><td><span class="keys">⌘B, ⌘K ⌘B</span></td><td class="desc">Toggle sidebar</td></tr>
+					<tr><td><span class="keys">⌘J</span></td><td class="desc">Toggle terminal</td></tr>
+					<tr><td><span class="keys">⌘⌥B</span></td><td class="desc">Toggle chat</td></tr>
+				</table>
+			</article>
+
+			<article class="card">
+				<h2>Code Actions</h2>
+				<table>
+					<tr><td><span class="keys">⌃Space</span></td><td class="desc">Autocomplete</td></tr>
+					<tr><td><span class="keys">⌘Enter</span></td><td class="desc">Insert line after</td></tr>
+					<tr><td><span class="keys">⌘⇧Enter</span></td><td class="desc">Insert line before</td></tr>
+				</table>
+			</article>
+
+			<article class="card">
+				<h2>Movement</h2>
+				<table>
+					<tr><td><span class="keys">⌘←</span></td><td class="desc">Beginning of line</td></tr>
+					<tr><td><span class="keys">⌘→</span></td><td class="desc">End of line</td></tr>
+					<tr><td><span class="keys">⌘⌫</span></td><td class="desc">Delete line</td></tr>
+					<tr><td><span class="keys">⌥⌫</span></td><td class="desc">Delete previous word</td></tr>
+					<tr><td><span class="keys">fn⌫ </span></td><td class="desc">Forward delete word</td></tr>
+					<tr><td><span class="keys">⇧⌥←</span></td><td class="desc">Select by word left</td></tr>
+					<tr><td><span class="keys">⇧⌥→</span></td><td class="desc">Select by word right</td></tr>
+				</table>
+			</article>
+
+			<article class="card">
+				<h2>Other</h2>
+				<table>
+					<tr><td></td></tr>
+				</table>
+			</article>
+		</section>
+
+		<p class="footer">Printable on A4 or Letter. Shortcut symbols follow the provided macOS Sublime Text keymap.</p>
+	</main>
+</body>
+</html>
