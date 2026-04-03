@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -147,6 +148,7 @@
 		}
 
 		@media (max-width: 820px) {
+
 			.hero,
 			.grid {
 				grid-template-columns: 1fr;
@@ -193,6 +195,7 @@
 		}
 	</style>
 </head>
+
 <body>
 	<main class="page">
 		<section class="hero">
@@ -211,118 +214,325 @@
 			<article class="card">
 				<h2>Files</h2>
 				<table>
-					<tr><td><span class="keys">⌘P</span></td><td class="desc">Go to file</td></tr>
-					<tr><td><span class="keys">⌘T</span></td><td class="desc">Go to file overlay</td></tr>
-					<tr><td><span class="keys">⌘⇧P</span></td><td class="desc">Command palette</td></tr>
-					<tr><td><span class="keys">⌘O</span></td><td class="desc">Open file prompt</td></tr>
-					<tr><td><span class="keys">⌘N</span></td><td class="desc">New file</td></tr>
-					<tr><td><span class="keys">⌘S</span></td><td class="desc">Save</td></tr>
-					<tr><td><span class="keys">⌘⌥S</span></td><td class="desc">Save all</td></tr>
-					<tr><td><span class="keys">⌘W</span></td><td class="desc">Close tab</td></tr>
-					<tr><td><span class="keys">⌘⇧T</span></td><td class="desc">Reopen closed file</td></tr>
+					<tr>
+						<td><span class="keys">⌘P</span></td>
+						<td class="desc">Go to file</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘T</span></td>
+						<td class="desc">Go to file overlay</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧P</span></td>
+						<td class="desc">Command palette</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘O</span></td>
+						<td class="desc">Open file prompt</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘N</span></td>
+						<td class="desc">New file</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘S</span></td>
+						<td class="desc">Save</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⌥S</span></td>
+						<td class="desc">Save all</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘W</span></td>
+						<td class="desc">Close tab</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧T</span></td>
+						<td class="desc">Reopen closed file</td>
+					</tr>
 				</table>
 			</article>
 
 			<article class="card">
 				<h2>Editing</h2>
 				<table>
-					<tr><td><span class="keys">⌘Z</span></td><td class="desc">Undo</td></tr>
-					<tr><td><span class="keys">⌘⇧Z</span></td><td class="desc">Redo</td></tr>
-					<tr><td><span class="keys">⌘/, ⌘'</span></td><td class="desc">Toggle comment</td></tr>
-					<tr><td><span class="keys">⌘⌥'</span></td><td class="desc">Toggle block comment</td></tr>
-					<tr><td><span class="keys">⌘X</span></td><td class="desc">Delete line</td></tr>
-					<tr><td><span class="keys">⌘⇧D</span></td><td class="desc">Duplicate line</td></tr>
-					<tr><td><span class="keys">⌘⇧J</span></td><td class="desc">Join lines</td></tr>
-					<tr><td><span class="keys">⌃⌘↑</span></td><td class="desc">Move line up</td></tr>
-					<tr><td><span class="keys">⌃⌘↓</span></td><td class="desc">Move line down</td></tr>
-					<tr><td><span class="keys">⌃⇧↑</span></td><td class="desc">Add cursor above</td></tr>
-					<tr><td><span class="keys">⌃⇧↓</span></td><td class="desc">Add cursor below</td></tr>
-					<tr><td><span class="keys">⌘ <span class="meta">+ Click</span></span></td><td class="desc">Add cursor at clicked position</td></tr>
+					<tr>
+						<td><span class="keys">⌘Z</span></td>
+						<td class="desc">Undo</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧Z</span></td>
+						<td class="desc">Redo</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘/, ⌘'</span></td>
+						<td class="desc">Toggle comment</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⌥'</span></td>
+						<td class="desc">Toggle block comment</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘X</span></td>
+						<td class="desc">Delete line</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧D</span></td>
+						<td class="desc">Duplicate line</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧J</span></td>
+						<td class="desc">Join lines</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃⌘↑</span></td>
+						<td class="desc">Move line up</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃⌘↓</span></td>
+						<td class="desc">Move line down</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃⇧↑</span></td>
+						<td class="desc">Add cursor above</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃⇧↓</span></td>
+						<td class="desc">Add cursor below</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘ <span class="meta">+ Click</span></span></td>
+						<td class="desc">Add cursor at clicked position</td>
+					</tr>
 				</table>
 			</article>
 
 			<article class="card">
 				<h2>Selection</h2>
 				<table>
-					<tr><td><span class="keys">⌘A</span></td><td class="desc">Select all</td></tr>
-					<tr><td><span class="keys">⌘L</span></td><td class="desc">Select line</td></tr>
-					<tr><td><span class="keys">⌘D</span></td><td class="desc">Add next match</td></tr>
-					<tr><td><span class="keys">⌘K ⌘D</span></td><td class="desc">Skip current match</td></tr>
-					<tr><td><span class="keys">⌘⇧L</span></td><td class="desc">Split into lines</td></tr>
-					<tr><td><span class="keys">⌘⇧A</span></td><td class="desc">Expand smart selection</td></tr>
-					<tr><td><span class="keys">⌃⇧M</span></td><td class="desc">Select brackets</td></tr>
+					<tr>
+						<td><span class="keys">⌘A</span></td>
+						<td class="desc">Select all</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘L</span></td>
+						<td class="desc">Select line</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘D</span></td>
+						<td class="desc">Add next match</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘K ⌘D</span></td>
+						<td class="desc">Skip current match</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧L</span></td>
+						<td class="desc">Split into lines</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧A</span></td>
+						<td class="desc">Expand smart selection</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃⇧M</span></td>
+						<td class="desc">Select brackets</td>
+					</tr>
 				</table>
 			</article>
 
 			<article class="card">
 				<h2>Search</h2>
 				<table>
-					<tr><td><span class="keys">⌘F</span></td><td class="desc">Find in file</td></tr>
-					<tr><td><span class="keys">⌘⌥F</span></td><td class="desc">Replace in file</td></tr>
-					<tr><td><span class="keys">⌘G</span></td><td class="desc">Find next</td></tr>
-					<tr><td><span class="keys">⌘⇧G</span></td><td class="desc">Find previous</td></tr>
-					<tr><td><span class="keys">⌘⇧F</span></td><td class="desc">Find in files</td></tr>
-					<tr><td><span class="keys">⌘⌥E</span></td><td class="desc">Replace next</td></tr>
+					<tr>
+						<td><span class="keys">⌘F</span></td>
+						<td class="desc">Find in file</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⌥F</span></td>
+						<td class="desc">Replace in file</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘G</span></td>
+						<td class="desc">Find next</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧G</span></td>
+						<td class="desc">Find previous</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧F</span></td>
+						<td class="desc">Find in files</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⌥E</span></td>
+						<td class="desc">Replace next</td>
+					</tr>
 				</table>
 			</article>
 
 			<article class="card">
 				<h2>Navigation</h2>
 				<table>
-					<tr><td><span class="keys">⌘R</span></td><td class="desc">Go to symbol in file</td></tr>
-					<tr><td><span class="keys">⌘⇧R</span></td><td class="desc">Go to symbol in project</td></tr>
-					<tr><td><span class="keys">⌃G</span></td><td class="desc">Go to line</td></tr>
-					<tr><td><span class="keys">F12</span></td><td class="desc">Go to definition</td></tr>
-					<tr><td><span class="keys">⇧F12</span></td><td class="desc">Find references</td></tr>
-					<tr><td><span class="keys">⌃-</span></td><td class="desc">Jump back</td></tr>
-					<tr><td><span class="keys">⌃⇧-</span></td><td class="desc">Jump forward</td></tr>
-					<tr><td><span class="keys">⌃M</span></td><td class="desc">Move to bracket</td></tr>
+					<tr>
+						<td><span class="keys">⌘R</span></td>
+						<td class="desc">Go to symbol in file</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧R</span></td>
+						<td class="desc">Go to symbol in project</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃G</span></td>
+						<td class="desc">Go to line</td>
+					</tr>
+					<tr>
+						<td><span class="keys">F12</span></td>
+						<td class="desc">Go to definition</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⇧F12</span></td>
+						<td class="desc">Find references</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃-</span></td>
+						<td class="desc">Jump back</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃⇧-</span></td>
+						<td class="desc">Jump forward</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃M</span></td>
+						<td class="desc">Move to bracket</td>
+					</tr>
 				</table>
 			</article>
 
 			<article class="card">
 				<h2>Tabs and Panes</h2>
 				<table>
-					<tr><td><span class="keys">⌘⌥←</span></td><td class="desc">Previous tab</td></tr>
-					<tr><td><span class="keys">⌘⌥→</span></td><td class="desc">Next tab</td></tr>
-					<tr><td><span class="keys">⌘1...⌘9</span></td><td class="desc">Jump to tab index</td></tr>
-					<tr><td><span class="keys">⌘B, ⌘K ⌘B</span></td><td class="desc">Toggle sidebar</td></tr>
-					<tr><td><span class="keys">⌘J</span></td><td class="desc">Toggle terminal</td></tr>
-					<tr><td><span class="keys">⌘⌥B</span></td><td class="desc">Toggle chat</td></tr>
+					<tr>
+						<td><span class="keys">⌘⌥←</span></td>
+						<td class="desc">Previous tab</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⌥→</span></td>
+						<td class="desc">Next tab</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘1...⌘9</span></td>
+						<td class="desc">Jump to tab index</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘B, ⌘K ⌘B</span></td>
+						<td class="desc">Toggle sidebar</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘J</span></td>
+						<td class="desc">Toggle terminal</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⌥B</span></td>
+						<td class="desc">Toggle chat</td>
+					</tr>
 				</table>
 			</article>
 
 			<article class="card">
 				<h2>Code Actions</h2>
 				<table>
-					<tr><td><span class="keys">⌃Space</span></td><td class="desc">Autocomplete</td></tr>
-					<tr><td><span class="keys">⌘Enter</span></td><td class="desc">Insert line after</td></tr>
-					<tr><td><span class="keys">⌘⇧Enter</span></td><td class="desc">Insert line before</td></tr>
+					<tr>
+						<td><span class="keys">⌃Space</span></td>
+						<td class="desc">Autocomplete</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘.</span></td>
+						<td class="desc">Quick fix / code actions</td>
+					</tr>
+					<tr>
+						<td><span class="keys">F2</span></td>
+						<td class="desc">Rename symbol</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃⇧R</span></td>
+						<td class="desc">Refactor</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘Enter</span></td>
+						<td class="desc">Insert line after</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧Enter</span></td>
+						<td class="desc">Insert line before</td>
+					</tr>
 				</table>
 			</article>
 
 			<article class="card">
 				<h2>Movement</h2>
 				<table>
-					<tr><td><span class="keys">⌘←</span></td><td class="desc">Beginning of line</td></tr>
-					<tr><td><span class="keys">⌘→</span></td><td class="desc">End of line</td></tr>
-					<tr><td><span class="keys">⌘⌫</span></td><td class="desc">Delete line</td></tr>
-					<tr><td><span class="keys">⌥⌫</span></td><td class="desc">Delete previous word</td></tr>
-					<tr><td><span class="keys">fn⌫ </span></td><td class="desc">Forward delete word</td></tr>
-					<tr><td><span class="keys">⇧⌥←</span></td><td class="desc">Select by word left</td></tr>
-					<tr><td><span class="keys">⇧⌥→</span></td><td class="desc">Select by word right</td></tr>
+					<tr>
+						<td><span class="keys">⌘←</span></td>
+						<td class="desc">Beginning of line</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘→</span></td>
+						<td class="desc">End of line</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⌫</span></td>
+						<td class="desc">Delete line</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌥⌫</span></td>
+						<td class="desc">Delete previous word</td>
+					</tr>
+					<tr>
+						<td><span class="keys">fn⌫ </span></td>
+						<td class="desc">Forward delete word</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⇧⌥←</span></td>
+						<td class="desc">Select by word left</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⇧⌥→</span></td>
+						<td class="desc">Select by word right</td>
+					</tr>
 				</table>
 			</article>
 
 			<article class="card">
 				<h2>Other</h2>
-				<table>
-					<tr><td></td></tr>
+		<table>
+					<tr>
+						<td><span class="keys">⌘K ⌘S</span></td>
+						<td class="desc">Open keyboard shortcuts</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧E</span></td>
+						<td class="desc">Focus Explorer</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃⇧G</span></td>
+						<td class="desc">Source Control</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌘⇧X</span></td>
+						<td class="desc">Extensions</td>
+					</tr>
+					<tr>
+						<td><span class="keys">⌃⇧`</span></td>
+						<td class="desc">Terminal</td>
+					</tr>
 				</table>
 			</article>
 		</section>
 
-		<p class="footer">GitHub repository <a href="https://github.com/miksula/vscode-keybindings">vscode-keybindings</a></p>
+		<p class="footer">GitHub repository <a href="https://github.com/miksula/vscode-keybindings">vscode-keybindings</a>
+		</p>
 	</main>
 </body>
+
 </html>
